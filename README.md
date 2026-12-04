@@ -2,7 +2,7 @@
 
 I care about making the web usable by everyone, and secure.
 
-Here you'll find some projects and experiments from my time as a developer.
+Here you'll find projects, tests and experiments, some from my time as a developer and some more recent.
 
 ## Find me around the web 🌎
 
