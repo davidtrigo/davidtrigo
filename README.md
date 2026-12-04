@@ -2,7 +2,7 @@
 
 💬 Hi! I am David .A software developer who loves passionate  to explore new technologies and  leverage it to solve real-life problems.
 
-<div align="center">&nbsp;<img src="https://github-readme-stats.vercel.app/api?username=davidtrigo&amp;show_icons=true" alt="davidtrigo" align="center" /></div>
+
 
 ## Find me around the web 🌎
 <p>&nbsp; <a href="https://twitter.com/davidtrigocom"> <img src="https://img.shields.io/badge/@davidtrigocom-30302f?style=flat&amp;logo=twitter" /></a></p>
